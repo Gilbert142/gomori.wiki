@@ -308,3 +308,152 @@ _String used in this example: `Normal \fbBold \fb\fiItalic`_
 `\caseSwitch{s?x:y}`- If switch `s` is on, shows value passed as `x`, otherwise shows value passed as `y`. `x` and `y` can be operators. The `:` and `?` are mandatory separators.
 
 `\caseEval{e?x:y}` - Executes javascript code passed as `e` and if the value is truthy, shows value passed as `x`, otherwise shows value passed as `y`. `x` and `y` can be operators. The `:` and `?` are mandatory separators.
+
+***
+
+***ToDo: Explain the below futher***
+
+`\amhp[number]` - Returns the Max HP of actor with ID `number`
+
+`\ahp[number]` - Returns the current HP of actor with ID `number`
+
+`\ahp%[number]` - Returns the HP% of actor with ID `number`
+
+`\ammp[number]` - Returns the Max juice of actor with ID `number`
+
+`\amp[number]` - Returns the Juice of actor with ID `number`
+
+`\amp%[number]` - Returns the Juice% of actor with ID `number`
+
+`\amtp[number]` - Returns the Max TP of actor with ID `number`
+
+`\atp[number]` - Returns the TP of actor with ID `number`
+
+`\atp%[number]` - Returns the TP% of actor with ID `number`
+
+`\aatk[number]` - Returns the ATK of actor with ID `number`
+
+`\adef[number]` - Returns the DEF of actor with ID `number`
+
+`\amat[number]` - Returns the MAT of actor with ID `number`
+
+`\amdf[number]` - Returns the MDF of actor with ID `number`
+
+`\aagi[number]` - Returns the AGI of actor with ID `number`
+
+`\aluk[number]` - Returns the LUK of actor with ID `number`
+
+`\ahit[number]` - Returns the HIT of actor with ID `number`
+
+`\aeva[number]` - Returns the EVA of actor with ID `number`
+
+`\acri[number]` - Returns the CRI of actor with ID `number`
+
+`\acev[number]` - Returns the CEV of actor with ID `number`
+
+`\amev[number]` - Returns the MEV of actor with ID `number`
+
+`\amrf[number]` - Returns the MRF of actor with ID `number`
+
+`\acnt[number]` - Returns the CNT of actor with ID `number`
+
+`\ahrg[number]` - Returns the HRG of actor with ID `number`
+
+`\amrg[number]` - Returns the MRG of actor with ID `number`
+
+`\atrg[number]` - Returns the TRG of actor with ID `number`
+
+`\atgr[number]` - Returns the TGR of actor with ID `number`
+
+`\agrd[number]` - Returns the GRD of actor with ID `number`
+
+`\arec[number]` - Returns the REC of actor with ID `number`
+
+`\apha[number]` - Returns the PHA of actor with ID `number`
+
+`\amcr[number]` - Returns the MCR of actor with ID `number`
+
+`\atcr[number]` - Returns the TCR of actor with ID `number`
+
+`\apdr[number]` - Returns the PDR of actor with ID `number`
+
+`\amdr[number]` - Returns the MDR of actor with ID `number`
+
+`\afdr[number]` - Returns the FDR of actor with ID `number`
+
+`\aexr[number]` - Returns the EXR of actor with ID `number`
+
+***
+
+`\emhp[number]` - Returns the Max HP of enemy with ID `number`
+
+`\ehp[number]` - Returns the current HP of enemy with ID `number`
+
+`\ehp%[number]` - Returns the HP% of enemy with ID `number`
+
+`\emmp[number]` - Returns the Max juice of enemy with ID `number`
+
+`\emp[number]` - Returns the Juice of enemy with ID `number`
+
+`\emp%[number]` - Returns the Juice% of enemy with ID `number`
+
+`\emtp[number]` - Returns the Max TP of enemy with ID `number`
+
+`\etp[number]` - Returns the TP of enemy with ID `number`
+
+`\etp%[number]` - Returns the TP% of enemy with ID `number`
+
+`\eatk[number]` - Returns the ATK of enemy with ID `number`
+
+`\edef[number]` - Returns the DEF of enemy with ID `number`
+
+`\emat[number]` - Returns the MAT of enemy with ID `number`
+
+`\emdf[number]` - Returns the MDF of enemy with ID `number`
+
+`\eagi[number]` - Returns the AGI of enemy with ID `number`
+
+`\eluk[number]` - Returns the LUK of enemy with ID `number`
+
+`\ehit[number]` - Returns the HIT of enemy with ID `number`
+
+`\eeva[number]` - Returns the EVA of enemy with ID `number`
+
+`\ecri[number]` - Returns the CRI of enemy with ID `number`
+
+`\ecev[number]` - Returns the CEV of enemy with ID `number`
+
+`\emev[number]` - Returns the MEV of enemy with ID `number`
+
+`\emrf[number]` - Returns the MRF of enemy with ID `number`
+
+`\ecnt[number]` - Returns the CNT of enemy with ID `number`
+
+`\ehrg[number]` - Returns the HRG of enemy with ID `number`
+
+`\emrg[number]` - Returns the MRG of enemy with ID `number`
+
+`\etrg[number]` - Returns the TRG of enemy with ID `number`
+
+`\etgr[number]` - Returns the TGR of enemy with ID `number`
+
+`\egrd[number]` - Returns the GRD of enemy with ID `number`
+
+`\erec[number]` - Returns the REC of enemy with ID `number`
+
+`\epha[number]` - Returns the PHA of enemy with ID `number`
+
+`\emcr[number]` - Returns the MCR of enemy with ID `number`
+
+`\etcr[number]` - Returns the TCR of enemy with ID `number`
+
+`\epdr[number]` - Returns the PDR of enemy with ID `number`
+
+`\emdr[number]` - Returns the MDR of enemy with ID `number`
+
+`\efdr[number]` - Returns the FDR of enemy with ID `number`
+
+`\eexr[number]` - Returns the EXR of enemy with ID `number`
+
+## Yanfly Engine's Message Macro Plugin
+
