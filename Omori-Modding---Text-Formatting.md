@@ -463,3 +463,34 @@ _String used in this example: `Normal \fbBold \fb\fiItalic`_
 
 You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for instance)
 
+## TDS Text Effects
+
+`\SINV[number]` - Makes the text shake vertically (Accepted values are 1 and 2, 2 produces a more dense wave) [Video demo](https://cdn.discordapp.com/attachments/794907423592415272/804815319125590096/demo-2021-01-29_21.48.12.mp4)
+
+`\SINH[number]` - Makes the text shake horizontally (Accepted value is 1) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804815809360560198/demo-2021-01-29_21.50.36.mp4)
+
+`\QUAKE[number]` - Makes the text become wobble agressively (Accepted values are 1 and 2, 2 is less intense) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816368217489448/demo-2021-01-29_21.52.47.mp4)
+
+`\RAINBOW[number]` - Adds an animated rainbow effect to the text (Accepted value is 1) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816801140703303/demo-2021-01-29_21.54.29.mp4)
+
+## Archeia - Message codes
+
+`\Com[number]` - Invokes a common event (For example, in dream world making Mari say `\Com[219]` sends omori to black space)
+
+`\Var[var,value]` - Sets variable with ID `var` to `value`
+
+`\VarA[var,value]` - Adds `value` to variable with ID `var`
+
+`\VarS[var,value]` - Subtracts `value` from variable with ID `var`
+
+`\VarX[var,value]` - Multiplies variable with ID `var` by `value`
+
+`\VarD[var,value]` - Divides variable with ID `var` by `value`
+
+`\VarM[var,value]` - Sets variable with ID `var` to the module of variable with `value`
+
+## Omori Base
+
+`\DII[id]` - Displays the input icon for the given input `id`. The input `id` can be a string. Example usage: `\DII[down]`
+
+![Down button](https://cdn.discordapp.com/attachments/303476298809081856/804831991609557042/-_ARCH_-_6014842efsiRfQELo4wR.png)
