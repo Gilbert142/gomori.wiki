@@ -457,3 +457,9 @@ _String used in this example: `Normal \fbBold \fb\fiItalic`_
 
 ## Yanfly Engine's Message Macro Plugin
 
+`\m[number]` - Evaluates to macro with ID `number`.
+
+[Macro lookup table](https://github.com/Gilbert142/gomori/wiki/Omori-Modding---List-of-macros)
+
+You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for instance)
+
