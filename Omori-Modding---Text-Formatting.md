@@ -21,6 +21,7 @@ Each of the elements on the list above follows the RPGMaker convention for text 
 
 - Numeric, for example `\c[13]` where `13` is the parameter and `c` is the operator
 - Alphanumeric, for example `\fn<OMORI_GAME>` where `OMORI_GAME` is the parameter and `fn` is the operator. Additionally, these may take some text formatting as their parameters but it often can result in undefined behaviour, so it's advised to keep internal formatting to a minimum. A good use case for this feature might be, for example, printing the name of an actor.
+- Complex, for example `\caseSwitch{5?on:off}` where `5?on:off` is the value of the complex operator and `caseSwitch` is the operator. Note that depending on the plugin, complex operators can have their arguments resolve to values, however that is not a given.
 - None, for example `\{` where `{` is the operator and there is no parameter
 
 ### Window types
@@ -290,5 +291,20 @@ _String used in this example: `Normal \fbBold \fb\fiItalic`_
 
 `\msgreset` - Resets the positioning of message box to default
 
-## This article will be updated with more operators soon.
+## Yanfly Engine's Message Core Extension - Extended Message Pack 2
 
+`\qi[number]` - Returns the quantity of item with ID of `number` that the party currently has.
+
+`\qw[number]` - Returns the quantity of weapon with ID of `number` that the party currently has.
+
+`\qa[number]` - Returns the quantity of charms with ID of `number` that the party currently has.
+
+***
+
+`\compare<x:y>` - Changes message color depending on if `x` is greater than or equal to `y`. `x` and `y` can be operators. ***Note: There are more compare operators (`\compare1` to `\compare9`) but they only change the colors of the greater than or less than value.
+
+***
+
+`\caseSwitch{s?x:y}`- If switch `s` is on, shows value passed as `x`, otherwise shows value passed as `y`. `x` and `y` can be operators. The `:` and `?` are mandatory separators.
+
+`\caseEval{e?x:y}` - Executes javascript code passed as `e` and if the value is truthy, shows value passed as `x`, otherwise shows value passed as `y`. `x` and `y` can be operators. The `:` and `?` are mandatory separators.
