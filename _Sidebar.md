@@ -1,3 +1,4 @@
+## Wiki Navigation
 * [[Home]]
 * [[Modding]]
   * [[Text Formatting]]
