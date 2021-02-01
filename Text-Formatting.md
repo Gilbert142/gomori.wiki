@@ -459,7 +459,7 @@ _String used in this example: `Normal \fbBold \fb\fiItalic`_
 
 `\m[number]` - Evaluates to macro with ID `number`.
 
-[Macro lookup table](https://github.com/Gilbert142/gomori/wiki/Omori-Modding---List-of-macros)
+[Macro lookup table](https://github.com/Gilbert142/gomori/wiki/Text-Macros)
 
 You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for instance)
 
@@ -469,7 +469,7 @@ You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for i
 
 `\SINH[number]` - Makes the text shake horizontally (Accepted value is 1) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804815809360560198/demo-2021-01-29_21.50.36.mp4)
 
-`\QUAKE[number]` - Makes the text become wobble agressively (Accepted values are 1 and 2, 2 is less intense) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816368217489448/demo-2021-01-29_21.52.47.mp4)
+`\QUAKE[number]` - Makes the text wobble agressively (Accepted values are 1 and 2, 2 is less intense) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816368217489448/demo-2021-01-29_21.52.47.mp4)
 
 `\RAINBOW[number]` - Adds an animated rainbow effect to the text (Accepted value is 1) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816801140703303/demo-2021-01-29_21.54.29.mp4)
 
