@@ -16,6 +16,10 @@ To mod the game, you'll need to decrypt the game files. You'll need to install [
 If you plan on working in RPGMaker MV, you will also need to make a project file at the base of the "`www_decrypt/`" folder. Create a new file called "`Game.rpgproject`", and change its contents to "`RPGMV 1.6.1`". You may now open the "`Game.rpgproject`" file and start working in RPGMaker MV.
 
 # Modifying the Game
+Congratulations! If you followed all of the steps in [the last section](#the-workspace), then you're now ready to make modifications to the game! [Learn how to create your first mod](https://github.com/Gilbert142/gomori#making-mods). We encourage you to make modifications exclusively in your mod folder for easy testing and minimal work.
+
+For RPGMaker MV, this means copying over the JSON files in the "`data/`" directory into your mod. For Tiled maps, this means copying over the JSON files in the "`maps`" directory into your mod. For everything else, you may want to copy the files you wish to modify into your mod folder and work in there. Only copy files you've actually modified! Not doing so creates unnecessary conflicts with other mods!
+
 ## Editing Maps
 In RPGMaker MV, you will quickly find that all of the maps are missing their terrain. The terrain is stored separately from RPGMaker using a third-party tool called Tiled. Each map’s terrain is stored in a corresponding "`map[ID].json`" file in the "`maps/`" folder, where `[ID]` is the map’s ID. In RPGMaker, you can see a map’s ID by right clicking it in the map menu and selecting "Edit." It should display at the top left.
 
