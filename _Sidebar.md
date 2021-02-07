@@ -1,7 +1,7 @@
 ## Wiki Navigation
 * [[Home]]
-* [[Getting Started]]
 * [[Modding]]
+  * [[Getting Started]]
   * [[Protected Files]]
   * [[Text Formatting]]
   * [[Text Macros]]
