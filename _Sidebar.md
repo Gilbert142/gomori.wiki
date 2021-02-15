@@ -1,5 +1,6 @@
 ## Wiki Navigation
 * [[Home]]
+* [[Troubleshooting]]
 * [[Modding]]
   * [[Getting Started]]
   * [[Protected Files]]
