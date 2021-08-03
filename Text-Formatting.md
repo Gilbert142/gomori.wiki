@@ -14,6 +14,7 @@ OMORI uses text formatting facilities provided by the following software/plugins
 - TDS Text Effects
 - Archeia - Message Codes
 - A custom plugin (in the files called Omori BASE)
+- Text Language Processor
 
 Each of the elements on the list above follows the RPGMaker convention for text operators, mainly that each operator is prefixed with `\` (backslash)
 
@@ -494,3 +495,12 @@ You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for i
 `\DII[id]` - Displays the input icon for the given input `id`. The input `id` can be a string. Example usage: `\DII[down]`
 
 ![Down button](https://cdn.discordapp.com/attachments/303476298809081856/804831991609557042/-_ARCH_-_6014842efsiRfQELo4wR.png)
+
+## Text Language Processor
+
+Adding a `background` tab to the message setup will allow you to change the text box display. The numbers range from 0-2, 0 being default, 
+1 being dim, and 2 being fully transparent. For example:
+
+![](https://media.discordapp.net/attachments/794907423592415272/872258410186416149/unknown.png)
+
+Adding a `position` tab will allow you to change the position of the text box. The numbers range from 0-2, 0 being the top of the screen, 1 being the middle, and 2 being the bottom, which is the default.
