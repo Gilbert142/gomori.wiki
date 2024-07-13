@@ -1,5 +1,4 @@
 # List of macros
-
 - `1` (Alias: `\omo`) -> `\n<\n[1]>` (Shows name box with OMORI's name)
 - `2` (Alias: `\aub`) -> `\n<\n[2]>` (Shows name box with AUBREY's name)
 - `3` (Alias: `\kel`) -> `\n<\n[3]>` (Shows name box with KEL's name)
