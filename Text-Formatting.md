@@ -3,7 +3,6 @@
 This article describes how formatting text with inline operators works for localisation files.
 
 ### Background
-
 OMORI uses text formatting facilities provided by the following software/plugins:
 
 - RPG Maker
