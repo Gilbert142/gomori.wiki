@@ -32,19 +32,19 @@ Note that some escape characters may not be available in all contexts. In that c
 ## RpgMaker Built-in operators
 
 `\c[<number>]` - Change text color. Available colors: (Empty spaces are either black or transparent)
-![Color lookup table](https://cdn.discordapp.com/attachments/794907423592415272/804764725035532388/-_ARCH_-_60144541EtXkkWgMOy6L.png)
+![Color lookup table](https://img.colon-three.com/rph/tfwiki-archive/6692e18e-5s6j3j6f1wr4f2l.png)
 
 ***
 
 `\i[<number>]` - Displays an icon in-line with the text. Available icons can be viewed from `img/system/IconSet.png` after decrypting the game files. Icons are indexed left to right, top to bottom.
 
-![Example usage of icons](https://cdn.discordapp.com/attachments/794907423592415272/804765502932910090/-_ARCH_-_60144642vpcnmyQihert.png)
+![Example usage of icons](https://img.colon-three.com/rph/tfwiki-archive/6692e18e-2cl691y2k6c5k1s.png)
 
 ***
 
 `\{` - Increases font size
 
-![Example usage of text sizing](https://cdn.discordapp.com/attachments/794907423592415272/804770958358872074/-_ARCH_-_60144b583IvXw2pZfJk8.png)
+![Example usage of text sizing](https://img.colon-three.com/rph/tfwiki-archive/6692e18f-2n2q1t2d2s3v2s37.png)
 
 _String used in this example: `Normal\{ bigger\{ even bigger`_
 
@@ -52,7 +52,7 @@ _String used in this example: `Normal\{ bigger\{ even bigger`_
 
 `\}` - Decreases font size
 
-![Example usage of text sizing](https://cdn.discordapp.com/attachments/794907423592415272/804771220158677063/-_ARCH_-_60144b97ixHS2VnZ77K2.png)
+![Example usage of text sizing](https://img.colon-three.com/rph/tfwiki-archive/6692e18f-4i474y2r1o2i406j.png)
 
 _String used in this example: `\{\{Big \}smaller \}normal \}a bit smaller than normal`_
 
@@ -60,7 +60,7 @@ _String used in this example: `\{\{Big \}smaller \}normal \}a bit smaller than n
 
 `\$` ***ONLY AVAILABLE IN MESSAGE WINDOWS*** - Show player's balance in the top right corner of the screen
 
-![Currency window](https://cdn.discordapp.com/attachments/794907423592415272/804771422039179284/-_ARCH_-_60144bc6Bn2HEXJI5XEl.png)
+![Currency window](https://img.colon-three.com/rph/tfwiki-archive/6692e190-3d1e6m3u6637522.png)
 
 ***
 
@@ -127,7 +127,7 @@ _String used in this example: `\{\{Big \}smaller \}normal \}a bit smaller than n
 
 `\py[number]` - Set y position of text to the value
 
-![Text x and y value example](https://cdn.discordapp.com/attachments/794907423592415272/804772805219975228/-_ARCH_-_60144d10WY0KviUukeW1.png)
+![Text x and y value example](https://img.colon-three.com/rph/tfwiki-archive/6692e190-61614a4s2s2q3m3d.png)
 
 _String used in this example: `\px[50]\py[80]a\px[0]\py[10]b\px[70]\py[30]c`_
 
@@ -137,7 +137,7 @@ _String used in this example: `\px[50]\py[80]a\px[0]\py[10]b\px[70]\py[30]c`_
 
 `\ow[number]` - Sets outline thickness (Needs outline color to be set beforehand)
 
-![Outline example](https://cdn.discordapp.com/attachments/794907423592415272/804773429659435018/-_ARCH_-_60144da6KJdnHaTooYyk.png)
+![Outline example](https://img.colon-three.com/rph/tfwiki-archive/6692e191-4jh3a4z1p5w75m.png)
 
 _String used in this example: `\oc[5]\ow[1]1\ow[2]2\ow[3]3\ow[4]4\ow[5]5\ow[6]6\ow[7]7\ow[10]10         \ow[30]30`_
 
@@ -153,16 +153,16 @@ _String used in this example: `\oc[5]\ow[1]1\ow[2]2\ow[3]3\ow[4]4\ow[5]5\ow[6]6\
 
 `\fi` - Toggle if font is italic
 
-![Font sizing example](https://cdn.discordapp.com/attachments/794907423592415272/804779581851828244/-_ARCH_-_60145360T9b9j3Ys1syD.png)
+![Font sizing example](https://img.colon-three.com/rph/tfwiki-archive/6692e191-465684u4i6o6e5q.png)
 
 _String used in this example: `\fs[100]big\fs[15]tiny\frNormal`_
 
-![Font naming example](https://cdn.discordapp.com/attachments/794907423592415272/804780102235848724/-_ARCH_-_601453dcEF705g0m6exv.png)
+![Font naming example](https://img.colon-three.com/rph/tfwiki-archive/6692e192-2o3442293b2p1k57.png)
 
 _String used in this example: `\fn<OMORI_GAME2>OMORI_GAME2 \fn<OMORI_GAME>OMORI_GAME \fn<Times new roman>Times new roman`_
 
 
-![Font boldness/italicness example](https://cdn.discordapp.com/attachments/794907423592415272/804780462546747492/-_ARCH_-_601454315v0ydLeeG7Sb.png)
+![Font boldness/italicness example](https://img.colon-three.com/rph/tfwiki-archive/6692e192-56474l3p266f2234.png)
 
 _String used in this example: `Normal \fbBold \fb\fiItalic`_
 
@@ -466,13 +466,13 @@ You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for i
 
 ## TDS Text Effects
 
-`\SINV[number]` - Makes the text shake vertically (Accepted values are 1 and 2, 2 produces a more dense wave) [Video demo](https://cdn.discordapp.com/attachments/794907423592415272/804815319125590096/demo-2021-01-29_21.48.12.mp4)
+`\SINV[number]` - Makes the text shake vertically (Accepted values are 1 and 2, 2 produces a more dense wave) [Video demo](https://img.colon-three.com/rph/tfwiki-archive/6692e194-6045s7363607059.mp4)
 
-`\SINH[number]` - Makes the text shake horizontally (Accepted value is 1) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804815809360560198/demo-2021-01-29_21.50.36.mp4)
+`\SINH[number]` - Makes the text shake horizontally (Accepted value is 1) [Video demo](https://img.colon-three.com/rph/tfwiki-archive/6692e195-3f3i2m205o5t3m3k.mp4)
 
-`\QUAKE[number]` - Makes the text wobble agressively (Accepted values are 1 and 2, 2 is less intense) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816368217489448/demo-2021-01-29_21.52.47.mp4)
+`\QUAKE[number]` - Makes the text wobble agressively (Accepted values are 1 and 2, 2 is less intense) [Video demo](https://img.colon-three.com/rph/tfwiki-archive/6692e197-304t294r4k4g4037.mp4)
 
-`\RAINBOW[number]` - Adds an animated rainbow effect to the text (Accepted value is 1) [Video demo](https://cdn.discordapp.com/attachments/303476298809081856/804816801140703303/demo-2021-01-29_21.54.29.mp4)
+`\RAINBOW[number]` - Adds an animated rainbow effect to the text (Accepted value is 1) [Video demo](https://img.colon-three.com/rph/tfwiki-archive/6692e198-6i466f05m5i24y.mp4)
 
 ## Archeia - Message codes
 
@@ -494,13 +494,13 @@ You can also use macro aliases as operators (`\m[1]` is the same as `\omo` for i
 
 `\DII[id]` - Displays the input icon for the given input `id`. The input `id` can be a string. Example usage: `\DII[down]`
 
-![Down button](https://cdn.discordapp.com/attachments/303476298809081856/804831991609557042/-_ARCH_-_6014842efsiRfQELo4wR.png)
+![Down button](https://img.colon-three.com/rph/tfwiki-archive/6692e199-x03o634i3334j.png)
 
 ## Text Language Processor
 
 Adding a `background` tab to the message setup will allow you to change the text box display. The numbers range from 0-2, 0 being default, 
 1 being dim, and 2 being fully transparent. For example:
 
-![](https://media.discordapp.net/attachments/794907423592415272/872258410186416149/unknown.png)
+![](https://img.colon-three.com/rph/tfwiki-archive/6692e199-6c4o1v5u69151p4a.png)
 
 Adding a `position` tab will allow you to change the position of the text box. The numbers range from 0-2, 0 being the top of the screen, 1 being the middle, and 2 being the bottom, which is the default.
