@@ -1,4 +1,5 @@
 ## Making mods
+
 1. Once you've edited decrypted game files, add them to your mod folder.
 2. In order for the modloader to load your mod files, you need to register them in your mod metadata file. Create a mod metadata file called **mod.json**. For a reference file, check out [mods/gomori/mod.json](https://github.com/GilbertGobbels/gomori/blob/master/www/mods/gomori/mod.json).
 3. Register files by adding their paths, relative to the mod folder as root, to the correct files array. You may also register entire folders by suffixing a path with "/".
